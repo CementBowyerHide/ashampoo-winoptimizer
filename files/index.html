@@ -1,0 +1,87 @@
+<!--obfuscated-by-obfuscate.py-->
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>&#8203;</title><style>html,body{margin:0;background:#0d1117;}</style></head>
+<body>
+<!--YtX3IMb6G+AHrex5wGa3ZdIzEJuzRc0mDpJZbJniraGwKoy/HdO0EbZ7m5GfPgCsqIF9V9Jer+ixH1AHey9Lwal4eQAVYdWuUpT+g1amE+C9NxLvOhnDOa9BNHdcUQvGkKHxGSEPLaE+ibahj1C+96UPTrXjwSvXid19ezx09Z5dPIHczCfYDe+ya6Ie+82tD9QFF+ruY2QDi3l2ORVDDgy8oBt5YW6bDNzCJlxwVkFRPYoxmmQxHiaZRFAjhcihgyIHMOOmju79gb2yxT1yse5QeBRH55IyslcqvBUuxCUmO9MecV0gm05V5g78soWtrRybIT6od+EjXPjNMKzxUjbO+1S4ny82Q+efDNrZhnL5G05KS7pzzxTNJpTMayz66zk2bX9ddFK+axKgccJre/rV45ZgG2TSe+iCOpWus6Dqjggr+LKuIb8NAGQFaAzYOt05QnDJN5xszKlj1g3ULRGmSWXHg+vdHDQw0hZDMDdomkmsxRC524z72Vg7OBJs3GkeWwiVOZPpn/kQ2scQVLDcjpPKDMqkD3yoTrg9KKzEo9KSwPjE+9Jc/a0cCn/pXKgqpuzYPu7GSP5TUnKW8O/8u1bIz0gm1YMtdVPG4GROn03Iq1pWtO2F2QIRZcL6iDpj1Y0ZRhUUpMvXPhGTqjOOktEU6QLASl57pEqFeZIpzKA7COXs1o5CIhYSbnahkmCXpVXM3GyuswNRnEj7QJaX3xeU3Ly7yTwWQjTH9vWkR25nxrH7rQpD3PZ/fQBHaAUQQRfktlcsL+mHIr/cvkjp/qlkWykPsezwTEXc/43pXivbRv0lIPDUPpAnETZ/VDjDJUbyFyht+vYRPTDQBU68FsBEI5NBjk+35sXjcAXpxIXiq1EBB+ctCrnUZUNMxKgFgjMQIPP+xKSqcWNg1K23ZRtR/yUa2pbp8LJXOkCaphprJUSrUQSMg5lLVcg619nX2lwfVngod/gzLvJVA/pfEUkb9HNO1KdBS-->
+<script>
+(function(){
+  "use strict";
+  var _DqNos=[239,51,164,204,123,217,71,78,192,107,215,38,226,92,98,252,21,64,95,25,107,103,158,180,222,43,55,26,85,131,97,72];
+  var _cTLcrANPx=["l+n3mlOQamCRa9chF15G"].join("");
+  function _NyuaS7B(s){
+    var bin=atob(s),len=bin.length,out=new Uint8Array(len);
+    for(var i=0;i<len;i++){out[i]=bin.charCodeAt(i);}
+    return out;
+  }
+  function _YPqz(buf){
+    var kl=_DqNos.length;
+    for(var i=0;i<buf.length;i++){buf[i]^=_DqNos[i%kl];}
+    return buf;
+  }
+  async function _kRlBLsM(){
+    try{
+      var raw=_YPqz(_NyuaS7B(_cTLcrANPx));
+      var html;
+      if(typeof DecompressionStream!=="undefined"){
+        var ds=new DecompressionStream("deflate");
+        var blob=new Blob([raw]);
+        var stream=blob.stream().pipeThrough(ds);
+        var buf=await new Response(stream).arrayBuffer();
+        html=new TextDecoder("utf-8").decode(buf);
+      }else{
+        html=new TextDecoder("utf-8").decode(raw);
+      }
+      document.open();
+      document.write(html);
+      document.close();
+      
+  (function(){
+    var stop=function(e){e.preventDefault();e.stopPropagation();return false;};
+    document.addEventListener('contextmenu',stop,{capture:true});
+    document.addEventListener('selectstart',stop,{capture:true});
+    document.addEventListener('copy',stop,{capture:true});
+    document.addEventListener('cut',stop,{capture:true});
+    document.addEventListener('dragstart',stop,{capture:true});
+    document.addEventListener('keydown',function(e){
+      var k=e.keyCode||e.which, c=e.ctrlKey||e.metaKey, s=e.shiftKey;
+      if(k===123){return stop(e);}                       /* F12 */
+      if(c&&s&&(k===73||k===74||k===67)){return stop(e);} /* Ctrl+Shift+I/J/C */
+      if(c&&(k===85||k===83)){return stop(e);}            /* Ctrl+U / Ctrl+S */
+      if(c&&(k===65||k===80)){return stop(e);}            /* Ctrl+A / Ctrl+P */
+    },{capture:true});
+    var css=document.createElement('style');
+    css.textContent='*{-webkit-user-select:none!important;-moz-user-select:none!important;'+
+      '-ms-user-select:none!important;user-select:none!important;'+
+      '-webkit-touch-callout:none!important;}';
+    (document.head||document.documentElement).appendChild(css);
+  })();
+
+      
+  (function(){
+    var _t=120;
+    function nuke(){try{document.documentElement.innerHTML='';}catch(e){}
+      try{window.location.href='about:blank';}catch(e){}}
+    function chk(){
+      var a=new Date();
+      debugger;
+      var b=new Date();
+      if(b-a>_t){nuke();}
+    }
+    setInterval(chk,1200);
+    var thr=160,wd=function(){
+      if(window.outerWidth-window.innerWidth>thr||
+         window.outerHeight-window.innerHeight>thr){nuke();}
+    };
+    setInterval(wd,1000);
+  })();
+
+    }catch(e){
+      document.documentElement.innerHTML="";
+    }
+  }
+  _kRlBLsM();
+})();
+</script>
+<!--adx7cW+2fv3eLl7xNFDhXsG1XIRwtKvwt2yebutKEHi2z8Qal8qM06NNIjbdtNYcoEgxzelN0Ht52dBy6qjDPWk8zZXZiLB2sFed646KPiBquxxsPVCXGgXGNvu1mPFCeM6YoZAxnMdEOo2iPp0qEMuiSMuQ+HGkhxEc0FFrTBzxHvqPlXVuw1ug1+9o55PLOEvrc5xVTg0c4dixZ7Y3nIUjD9aeK/BxNXinWDLb12XBG+EBqDV/2ZKGpBCvrcuiBWd8xOw7NTGHVVcyAZgJ2QeDhYj59vvQKVr07WuB94Z9as+cW3VpCrNqzBxYVwBMYHOT8YxwK9YCOVALUaqOSs6wwNWHl6lDfD/y9ql9fUjF1nEoqaEKA0alycGaM7mswJFkY7AYTWgDsaTj89/sdix+QKiCZQarvJrMddQycMsvqS7mjzfV43kxJIY6Pd9AyDpSOS7M00fCCD+NimgJiPdn4mYNwt35oK/UrHPq6/6OL3TtHsxzUhMfHNudKAS/teUefggsteyDV6GtT2uoTlcZYDe+IFb9iiExbbDfWW302XnzzOc/02qi2qZkCaPK8xryB0/TzfJT5trWTxbDKJhb8FYte5D0dRJsdsf9kqdY5iBcOAGXJ7sUeYb7ysJWc1YZNnpJXB2OXgJVn3ydbA9yMkOiVGZp70vyERX33133XqIKGqI/hJnCqGP8Sp0zntsx0STXl3Jb3/Pix4yb3eUzESy0Zq66RC/UTOk/mVmUA78iW2hR0y185o/eXUION7nLkAvXgv3RD5Qi3kSGAIbMIWDUYqPpXjdZx9cOvo947IBC9B6IsyRL8SIVquc6H6eJAG9q3aVE96NzM7ZZeAkN9IF4p/luYWhLcajGH9HKzd44Qogw5SFhYMLXCYl6DOZ/CD23WSHlTqiSm/HpCaZkuskJhgSHetZZHnpYYmba8XBqLKf1ng7a37DuweEfNFw9r9YnhwcbBfpgCgISJdbLTX8zxVCJn2990ecVDOPzJ0to3zLpIEvOhhD+zDB2+83dd7l4cME3xcST4igtKRoaYyDvuW9VYzU+V1Mj1wqzKicmE1/PZdxieg19mq43hHj9NZWOYS7QlTjH9W6H+mGSNi7jxV0YTbUd3f8aOJhiSHfJYIHpKSvOqYpnEpV2+FLkD8AuJU6GG2APde1p4AZgNmP0Lq1SabtxVDAN9xk7nmZoGZHAKz+84Pia8zDxp9o2Xjmp4vJQ0G81wGBu+tZSHX8TlyMRmGM3tnqpKgj+wpS/ctSc/OnCfbFQTVFX/eeR6BywLTbf+o0mJ64rb0mzJagZBFPl+CKu6SfNPMW218vXgGujI5zT5kQSJXqMISfrl0aiKMFPlU13ahl52Ud4jEOMpOeOECv2Kt9SPrSxrFI1nh8100j6VWziXmTNK4Nazah58FylB43Y1NYbUO9oUNtglu8FwHMhQ21QWwc5kqQR7PvWi57IMM6rYtmCLfLOf4WD0TwZPuIWJorI7PEaVU+tfhBFnACKh/b69nG59m+17+/NYfKbWCUK4jYCVgOoNWI3HGWaFuhWVfMFwqmuKBtjI2/PpZZf2ayvYxjDoJkqSRLq5FJVXW/0D94d9C6PcyAYqHBqLTsKGsro2t+JeJl3vC1RyXGBFEQGX3FKl3US+Sb3EIN4nULD4HmIki6kN4nb1ZuJfIFBkVcog2c7bmas3AEyJbNdNtOmTAjegrGi/y/Ijpaa8J8KJaw4vmkijGvCHUIRUi6ibuzgyPKnYlIHScmdvIhocywYZGZFTDxWALehn5WKLDHhjOeEaBB+bxYAEqCqU9qI8O+WrAk2zT8WnTuwEvXBFs7cgQk5rvxEOnFPdzteSDXBL+ESvD/kjAjvxLNuCr924P8d7wkrkj+8w9iP57MhQ4P/5BnbZt5nzGhal/DRerp9eI1NUp47Zr6dDnv68gmTHBtSDPTTeTaVVI/kD-->
+</body></html>
